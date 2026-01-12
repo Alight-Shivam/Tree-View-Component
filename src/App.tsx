@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { TreeView } from './components/TreeView';
 import { generateInitialData } from './utils/mockApi';
 import { TreeNode } from './components/TreeView/types';
